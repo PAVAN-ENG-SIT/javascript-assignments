@@ -1,0 +1,94 @@
+ body{
+    background-color: beige;
+      font-family: Arial, sans-serif;
+     }
+                                                      #header{
+                                                          width:100%;
+                                                          position:fixed;
+                                                          top:0;
+                                                          border-radius: 10px;
+                                                          background-color: black;
+                                                        }
+
+
+
+
+                                                                                                        
+                               
+                                                nav{
+                                                    display:flex;
+                                                    justify-content:space-between;
+                                                    
+                                                }
+
+                                                .home{
+                                                    margin:10px ;
+                                                    padding:10px;
+                                                    border-radius: 5px;
+                                                    color:aliceblue;
+                                                    background-color: black;
+                                                }
+
+                      
+                                                
+                                                .ele{
+
+                                                   margin-top:10px ;
+                                                   
+                                                    border-radius: 5px;
+                                                    padding:10px;
+                                                    color:aliceblue;
+                                                    background-color: black;
+                                                }
+
+
+h1,.box{
+    text-align:center;
+}
+/* .img{
+    display:flex;
+    justify-content: center;
+}
+img{
+    height:320px;
+    width:240px; 
+} */
+
+img{
+    display:block;
+    height:320px;
+    width:240px; 
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+      .tableprojects{
+        display:flex;
+        justify-content:center;
+      }
+
+      .me{
+
+        margin:100px auto;
+
+      }
+
+      footer{
+        width:100%;
+        background-color:black;
+        color:white;
+        border:none;
+        border-radius:10px;
+   
+      }
+
+      .box{
+        height:auto;
+        width:auto;
+        border:none;
+        border-color:skyblue;
+
+
+
+      }

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess a number game</title>
+    <style>
+        body{
+            margin:0.5rem;
+            border:0.2rem solid rgb(74, 119, 215);
+            background-color: beige;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        h1{
+            font-size: 5rem;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="center">
+        <div class="h1">
+    <h1>Guess a number game</h1>
+    </div>
+
+
+
+    <script>
+        //Syntax is Math.floor(Math.random *(max-min+1))+min;
+        var randomnum=Math.floor(Math.random()*(10-1+1))+1;
+        let choices=0;
+        let max=5;
+        while(choices<=max){
+            choices++;
+            var a=Number(prompt("guess a random number between 1-10"));
+        if(randomnum<a){
+            alert("your guess is high");
+        }
+        else if(randomnum>a){
+            alert("your guess is low");
+        }
+        else{
+            alert("your guess is correct the number is "+a+" no of choices used are "+choices);
+            break;
+        }
+        
+        if(choices==max){
+            alert("your turn are over the number is "+randomnum);
+        }
+        }
+
+
+    </script>
+</div>
+</body>
+</html>
